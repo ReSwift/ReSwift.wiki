@@ -1,6 +1,7 @@
 # Async Operations
 
 * [Declarative Effects with Redux Saga](https://github.com/yelouafi/redux-saga)
+* [Dev Tools for Redux Saga](), thanks for sharing @Aleksion!
 
 # Typed Actions
 
