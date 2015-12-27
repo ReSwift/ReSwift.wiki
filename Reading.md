@@ -1,0 +1,1 @@
+* [Declarative Effects with Redux Saga](https://github.com/yelouafi/redux-saga)
