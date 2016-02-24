@@ -7,3 +7,7 @@
 # Typed Actions
 
 * [Discussion on typed actions using type script in redux](https://github.com/rackt/redux/issues/992)
+
+#Reducers
+
+* Skip Reducers based on action filters: https://twitter.com/dan_abramov/status/702142754487410688
